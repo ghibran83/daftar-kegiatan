@@ -1,0 +1,59 @@
+body {
+  font-family: 'Segoe UI', sans-serif;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  padding: 70px;
+  background-image: url(imag.png);
+}
+
+/* Judul */
+h1 {
+  color : darkred;
+  margin-bottom: 20px;
+}
+
+/* Form styling */
+form {
+  background-color: white;
+  padding: 30px;
+  border-radius: 15px;
+  width: 100%;
+  max-width: 400px;
+  border: 2px solid darkred;
+}
+
+/* Input styling */
+input[type="text"] {
+  width: 100%;
+  padding: 10px;
+  border: 1px solid darkred;
+}
+
+/* Tombol styling */
+button {
+  margin-top: 10px;
+  padding: 10px 20px;
+  background-color: darkred;
+  color: #fff;
+  border: none;
+  border-radius: 5px;
+  cursor: pointer;
+  font-weight: bold;
+}
+
+#daftar {
+  list-style: none;
+  padding: 0;
+  margin-top: 20px;
+  width: 100%;
+  max-width: 400px;
+}
+
+#daftar li {
+  margin-bottom: 10px;
+  color: #333;
+  border-left: 4px solid #f5c518;
+  padding-left: 10px;
+}
+
